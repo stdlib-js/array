@@ -102,6 +102,7 @@
 
 ### Bug Fixes
 
+-   [`83d96bf`](https://github.com/stdlib-js/stdlib/commit/83d96bf000bb617869dcd17ed808be4a64dae10d) - return a single element in `array/base/logspace` when `length` is `1` [(#16937)](https://github.com/stdlib-js/stdlib/pull/16937)
 -   [`a163565`](https://github.com/stdlib-js/stdlib/commit/a163565462a09f6d4c2dcadd39048eb6632b7b7f) - avoid mutating source array [(#16346)](https://github.com/stdlib-js/stdlib/pull/16346)
 -   [`57405d9`](https://github.com/stdlib-js/stdlib/commit/57405d982378b2ead89e16dc4861054b04e61c5b) - address incorrect argument interpolation [(#16243)](https://github.com/stdlib-js/stdlib/pull/16243)
 -   [`d56bea5`](https://github.com/stdlib-js/stdlib/commit/d56bea50ea36c6860b8441d83a57c9b6e2f020b4) - correctly copying collection values and use correct assertion utility
@@ -116,9 +117,9 @@
 
 ### Closed Issues
 
-A total of 2 issues were closed in this release:
+A total of 3 issues were closed in this release:
 
-[#12890](https://github.com/stdlib-js/stdlib/issues/12890), [#15176](https://github.com/stdlib-js/stdlib/issues/15176)
+[#12890](https://github.com/stdlib-js/stdlib/issues/12890), [#15176](https://github.com/stdlib-js/stdlib/issues/15176), [#16910](https://github.com/stdlib-js/stdlib/issues/16910)
 
 </section>
 
@@ -130,6 +131,7 @@ A total of 2 issues were closed in this release:
 
 <details>
 
+-   [`83d96bf`](https://github.com/stdlib-js/stdlib/commit/83d96bf000bb617869dcd17ed808be4a64dae10d) - **fix:** return a single element in `array/base/logspace` when `length` is `1` [(#16937)](https://github.com/stdlib-js/stdlib/pull/16937) _(by SARTHAK)_
 -   [`f448d24`](https://github.com/stdlib-js/stdlib/commit/f448d247eddf37311ab7d14b6f8f76afc0a65625) - **feat:** add `lastIndexOf` method to `array/uint64` [(#15851)](https://github.com/stdlib-js/stdlib/pull/15851) _(by Divit Jain, Athan Reines)_
 -   [`30360e4`](https://github.com/stdlib-js/stdlib/commit/30360e49418ebe1bbfd9c895eca50441f3b8425f) - **feat:** add `lastIndexOf` method to `array/int64` [(#16717)](https://github.com/stdlib-js/stdlib/pull/16717) _(by Divit Jain, Athan Reines)_
 -   [`428da20`](https://github.com/stdlib-js/stdlib/commit/428da20858d3f5fc1581c257738fb4d71c25a594) - **feat:** add `keys` method to `array/uint64` [(#15820)](https://github.com/stdlib-js/stdlib/pull/15820) _(by Divit Jain, Athan Reines)_
