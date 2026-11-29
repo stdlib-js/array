@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-28)
+## Unreleased (2026-11-29)
 
 <section class="features">
 
 ### Features
 
+-   [`9094fd0`](https://github.com/stdlib-js/stdlib/commit/9094fd03e131c74e43b2190735a216b7a814214c) - add `map` method to `array/uint64` [(#15901)](https://github.com/stdlib-js/stdlib/pull/15901)
 -   [`f448d24`](https://github.com/stdlib-js/stdlib/commit/f448d247eddf37311ab7d14b6f8f76afc0a65625) - add `lastIndexOf` method to `array/uint64` [(#15851)](https://github.com/stdlib-js/stdlib/pull/15851)
 -   [`30360e4`](https://github.com/stdlib-js/stdlib/commit/30360e49418ebe1bbfd9c895eca50441f3b8425f) - add `lastIndexOf` method to `array/int64` [(#16717)](https://github.com/stdlib-js/stdlib/pull/16717)
 -   [`428da20`](https://github.com/stdlib-js/stdlib/commit/428da20858d3f5fc1581c257738fb4d71c25a594) - add `keys` method to `array/uint64` [(#15820)](https://github.com/stdlib-js/stdlib/pull/15820)
@@ -131,6 +132,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`9094fd0`](https://github.com/stdlib-js/stdlib/commit/9094fd03e131c74e43b2190735a216b7a814214c) - **feat:** add `map` method to `array/uint64` [(#15901)](https://github.com/stdlib-js/stdlib/pull/15901) _(by Divit Jain, Athan Reines)_
 -   [`83d96bf`](https://github.com/stdlib-js/stdlib/commit/83d96bf000bb617869dcd17ed808be4a64dae10d) - **fix:** return a single element in `array/base/logspace` when `length` is `1` [(#16937)](https://github.com/stdlib-js/stdlib/pull/16937) _(by SARTHAK)_
 -   [`f448d24`](https://github.com/stdlib-js/stdlib/commit/f448d247eddf37311ab7d14b6f8f76afc0a65625) - **feat:** add `lastIndexOf` method to `array/uint64` [(#15851)](https://github.com/stdlib-js/stdlib/pull/15851) _(by Divit Jain, Athan Reines)_
 -   [`30360e4`](https://github.com/stdlib-js/stdlib/commit/30360e49418ebe1bbfd9c895eca50441f3b8425f) - **feat:** add `lastIndexOf` method to `array/int64` [(#16717)](https://github.com/stdlib-js/stdlib/pull/16717) _(by Divit Jain, Athan Reines)_
