@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-29)
+## Unreleased (2026-12-09)
 
 <section class="features">
 
@@ -133,6 +133,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`e4d26cf`](https://github.com/stdlib-js/stdlib/commit/e4d26cf48ce28760462c13e7893f30fc6df88072) - **docs:** fix JSDoc examples [(#17224)](https://github.com/stdlib-js/stdlib/pull/17224) _(by anee3)_
 -   [`24c5060`](https://github.com/stdlib-js/stdlib/commit/24c5060cdc21b9b3913d0dce38403aa8cd625dbc) - **feat:** add `map` method to `array/int64` [(#16718)](https://github.com/stdlib-js/stdlib/pull/16718) _(by Divit Jain, Athan Reines)_
 -   [`9094fd0`](https://github.com/stdlib-js/stdlib/commit/9094fd03e131c74e43b2190735a216b7a814214c) - **feat:** add `map` method to `array/uint64` [(#15901)](https://github.com/stdlib-js/stdlib/pull/15901) _(by Divit Jain, Athan Reines)_
 -   [`83d96bf`](https://github.com/stdlib-js/stdlib/commit/83d96bf000bb617869dcd17ed808be4a64dae10d) - **fix:** return a single element in `array/base/logspace` when `length` is `1` [(#16937)](https://github.com/stdlib-js/stdlib/pull/16937) _(by SARTHAK)_
@@ -304,7 +305,7 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 11 people contributed to this release. Thank you to the following contributors:
+A total of 12 people contributed to this release. Thank you to the following contributors:
 
 -   Aditya Pratap Singh
 -   Athan Reines
@@ -316,6 +317,7 @@ A total of 11 people contributed to this release. Thank you to the following con
 -   Philipp Burckhardt
 -   SARTHAK
 -   Samarth Kolarkar
+-   anee3
 -   titanniya542-spec
 
 </section>
