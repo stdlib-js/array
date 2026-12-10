@@ -28,6 +28,7 @@ var Int32Array = require( './../../int32' );
 var Int8Array = require( './../../int8' );
 var Uint16Array = require( './../../uint16' );
 var Uint32Array = require( './../../uint32' );
+var Uint64Array = require( './../../uint64' );
 var Uint8Array = require( './../../uint8' );
 var Uint8ClampedArray = require( './../../uint8c' );
 var Complex64Array = require( './../../complex64' );
@@ -48,6 +49,7 @@ var ctors = {
 	'int8': Int8Array,
 	'uint16': Uint16Array,
 	'uint32': Uint32Array,
+	'uint64': Uint64Array,
 	'uint8': Uint8Array,
 	'uint8c': Uint8ClampedArray,
 	'complex64': Complex64Array,

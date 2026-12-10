@@ -22,6 +22,7 @@ import Complex128Array = require( './../../../complex128' );
 import Complex64Array = require( './../../../complex64' );
 import BooleanArray = require( './../../../bool' );
 import Float16Array = require( './../../../float16' );
+import Uint64Array = require( './../../../uint64' );
 
 /**
 * Returns a `Float64Array` constructor.
@@ -130,6 +131,18 @@ declare function ctors( dtype: 'int16' ): typeof Int16Array;
 * // returns <Function>
 */
 declare function ctors( dtype: 'int8' ): typeof Int8Array;
+
+/**
+* Returns a `Uint64Array` constructor.
+*
+* @param dtype - data type
+* @returns constructor
+*
+* @example
+* var ctor = ctors( 'uint64' );
+* // returns <Function>
+*/
+declare function ctors( dtype: 'uint64' ): typeof Uint64Array;
 
 /**
 * Returns a `Uint32Array` constructor.

@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-09)
+## Unreleased (2026-12-10)
 
 <section class="features">
 
 ### Features
 
+-   [`7b91828`](https://github.com/stdlib-js/stdlib/commit/7b9182870de3a3c797f24cf71fd148b658a800f9) - register `Uint64Array` in `array/ctors` [(#17057)](https://github.com/stdlib-js/stdlib/pull/17057)
 -   [`24c5060`](https://github.com/stdlib-js/stdlib/commit/24c5060cdc21b9b3913d0dce38403aa8cd625dbc) - add `map` method to `array/int64` [(#16718)](https://github.com/stdlib-js/stdlib/pull/16718)
 -   [`9094fd0`](https://github.com/stdlib-js/stdlib/commit/9094fd03e131c74e43b2190735a216b7a814214c) - add `map` method to `array/uint64` [(#15901)](https://github.com/stdlib-js/stdlib/pull/15901)
 -   [`f448d24`](https://github.com/stdlib-js/stdlib/commit/f448d247eddf37311ab7d14b6f8f76afc0a65625) - add `lastIndexOf` method to `array/uint64` [(#15851)](https://github.com/stdlib-js/stdlib/pull/15851)
@@ -133,6 +134,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`7b91828`](https://github.com/stdlib-js/stdlib/commit/7b9182870de3a3c797f24cf71fd148b658a800f9) - **feat:** register `Uint64Array` in `array/ctors` [(#17057)](https://github.com/stdlib-js/stdlib/pull/17057) _(by Abdul Kaium, Athan Reines)_
 -   [`e4d26cf`](https://github.com/stdlib-js/stdlib/commit/e4d26cf48ce28760462c13e7893f30fc6df88072) - **docs:** fix JSDoc examples [(#17224)](https://github.com/stdlib-js/stdlib/pull/17224) _(by anee3)_
 -   [`24c5060`](https://github.com/stdlib-js/stdlib/commit/24c5060cdc21b9b3913d0dce38403aa8cd625dbc) - **feat:** add `map` method to `array/int64` [(#16718)](https://github.com/stdlib-js/stdlib/pull/16718) _(by Divit Jain, Athan Reines)_
 -   [`9094fd0`](https://github.com/stdlib-js/stdlib/commit/9094fd03e131c74e43b2190735a216b7a814214c) - **feat:** add `map` method to `array/uint64` [(#15901)](https://github.com/stdlib-js/stdlib/pull/15901) _(by Divit Jain, Athan Reines)_
@@ -305,8 +307,9 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 12 people contributed to this release. Thank you to the following contributors:
+A total of 13 people contributed to this release. Thank you to the following contributors:
 
+-   Abdul Kaium
 -   Aditya Pratap Singh
 -   Athan Reines
 -   Divit Jain

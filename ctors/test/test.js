@@ -30,6 +30,7 @@ var Int32Array = require( './../../int32' );
 var Int8Array = require( './../../int8' );
 var Uint16Array = require( './../../uint16' );
 var Uint32Array = require( './../../uint32' );
+var Uint64Array = require( './../../uint64' );
 var Uint8Array = require( './../../uint8' );
 var Uint8ClampedArray = require( './../../uint8c' );
 var Complex64Array = require( './../../complex64' );
@@ -63,6 +64,7 @@ tape( 'the function returns array constructors', function test( t ) {
 		'int8',
 		'uint16',
 		'uint32',
+		'uint64',
 		'uint8',
 		'uint8c',
 		'complex64',
@@ -79,6 +81,7 @@ tape( 'the function returns array constructors', function test( t ) {
 		Int8Array,
 		Uint16Array,
 		Uint32Array,
+		Uint64Array,
 		Uint8Array,
 		Uint8ClampedArray,
 		Complex64Array,
