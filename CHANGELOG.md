@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-10)
+## Unreleased (2026-12-11)
 
 <section class="features">
 
@@ -134,6 +134,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`95c72bf`](https://github.com/stdlib-js/stdlib/commit/95c72bf2507b5fef8d35efb5c9888789c3a6bb99) - **bench:** refactor and add missing benchmark variants in `array/complex128` [(#17034)](https://github.com/stdlib-js/stdlib/pull/17034) _(by Divit Jain)_
 -   [`394c606`](https://github.com/stdlib-js/stdlib/commit/394c606d69b53db5567e8835f4b1a7a333a8129f) - **refactor:** decouple `array/uint64` from `array/dtype` [(#17054)](https://github.com/stdlib-js/stdlib/pull/17054) _(by Abdul Kaium)_
 -   [`7b91828`](https://github.com/stdlib-js/stdlib/commit/7b9182870de3a3c797f24cf71fd148b658a800f9) - **feat:** register `Uint64Array` in `array/ctors` [(#17057)](https://github.com/stdlib-js/stdlib/pull/17057) _(by Abdul Kaium, Athan Reines)_
 -   [`e4d26cf`](https://github.com/stdlib-js/stdlib/commit/e4d26cf48ce28760462c13e7893f30fc6df88072) - **docs:** fix JSDoc examples [(#17224)](https://github.com/stdlib-js/stdlib/pull/17224) _(by anee3)_
