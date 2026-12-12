@@ -136,6 +136,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`9c119a0`](https://github.com/stdlib-js/stdlib/commit/9c119a0dcca0c63066be5933f7910164880f1869) - **bench:** add benchmark [(#12332)](https://github.com/stdlib-js/stdlib/pull/12332) _(by Philipp Burckhardt)_
 -   [`092c26e`](https://github.com/stdlib-js/stdlib/commit/092c26e78e05a78be60e0fa6ee58f3421f497705) - **refactor:** align and simplify `array` TypeScript declarations [(#12366)](https://github.com/stdlib-js/stdlib/pull/12366) _(by Philipp Burckhardt)_
 -   [`e3d79ed`](https://github.com/stdlib-js/stdlib/commit/e3d79ed5835cbeb72291ea87de791dbe9af42802) - **fix:** correct TypeScript types in top-level `array` declarations [(#12365)](https://github.com/stdlib-js/stdlib/pull/12365) _(by Philipp Burckhardt, Athan Reines)_
 -   [`12adab4`](https://github.com/stdlib-js/stdlib/commit/12adab48dafb29d089b9b75566cf0e263c38ef9e) - **fix:** correct return and parameter types in `array/base` declarations [(#12364)](https://github.com/stdlib-js/stdlib/pull/12364) _(by Philipp Burckhardt, Athan Reines)_
