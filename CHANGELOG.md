@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-11)
+## Unreleased (2026-12-12)
 
 <section class="features">
 
@@ -105,6 +105,7 @@
 
 ### Bug Fixes
 
+-   [`12adab4`](https://github.com/stdlib-js/stdlib/commit/12adab48dafb29d089b9b75566cf0e263c38ef9e) - correct return and parameter types in `array/base` declarations [(#12364)](https://github.com/stdlib-js/stdlib/pull/12364)
 -   [`83d96bf`](https://github.com/stdlib-js/stdlib/commit/83d96bf000bb617869dcd17ed808be4a64dae10d) - return a single element in `array/base/logspace` when `length` is `1` [(#16937)](https://github.com/stdlib-js/stdlib/pull/16937)
 -   [`a163565`](https://github.com/stdlib-js/stdlib/commit/a163565462a09f6d4c2dcadd39048eb6632b7b7f) - avoid mutating source array [(#16346)](https://github.com/stdlib-js/stdlib/pull/16346)
 -   [`57405d9`](https://github.com/stdlib-js/stdlib/commit/57405d982378b2ead89e16dc4861054b04e61c5b) - address incorrect argument interpolation [(#16243)](https://github.com/stdlib-js/stdlib/pull/16243)
@@ -134,6 +135,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`12adab4`](https://github.com/stdlib-js/stdlib/commit/12adab48dafb29d089b9b75566cf0e263c38ef9e) - **fix:** correct return and parameter types in `array/base` declarations [(#12364)](https://github.com/stdlib-js/stdlib/pull/12364) _(by Philipp Burckhardt, Athan Reines)_
 -   [`95c72bf`](https://github.com/stdlib-js/stdlib/commit/95c72bf2507b5fef8d35efb5c9888789c3a6bb99) - **bench:** refactor and add missing benchmark variants in `array/complex128` [(#17034)](https://github.com/stdlib-js/stdlib/pull/17034) _(by Divit Jain)_
 -   [`394c606`](https://github.com/stdlib-js/stdlib/commit/394c606d69b53db5567e8835f4b1a7a333a8129f) - **refactor:** decouple `array/uint64` from `array/dtype` [(#17054)](https://github.com/stdlib-js/stdlib/pull/17054) _(by Abdul Kaium)_
 -   [`7b91828`](https://github.com/stdlib-js/stdlib/commit/7b9182870de3a3c797f24cf71fd148b658a800f9) - **feat:** register `Uint64Array` in `array/ctors` [(#17057)](https://github.com/stdlib-js/stdlib/pull/17057) _(by Abdul Kaium, Athan Reines)_
