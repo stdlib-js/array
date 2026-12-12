@@ -136,6 +136,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`8375ca3`](https://github.com/stdlib-js/stdlib/commit/8375ca32a753bdf74e7824678075ef30ea84b057) - **chore:** clean-up [(#17414)](https://github.com/stdlib-js/stdlib/pull/17414) _(by Philipp Burckhardt)_
 -   [`7d9be3e`](https://github.com/stdlib-js/stdlib/commit/7d9be3ed19ffff4f177ea2485a19ceaf7384a687) - **docs:** update examples [(#17387)](https://github.com/stdlib-js/stdlib/pull/17387) _(by stdlib-bot)_
 -   [`c98f571`](https://github.com/stdlib-js/stdlib/commit/c98f5716cda474c2f6d55033abfc74548d87d19a) - **docs:** clean-up [(#17388)](https://github.com/stdlib-js/stdlib/pull/17388) _(by stdlib-bot)_
 -   [`9c119a0`](https://github.com/stdlib-js/stdlib/commit/9c119a0dcca0c63066be5933f7910164880f1869) - **bench:** add benchmark [(#12332)](https://github.com/stdlib-js/stdlib/pull/12332) _(by Philipp Burckhardt)_
