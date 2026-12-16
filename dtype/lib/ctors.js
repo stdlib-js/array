@@ -23,6 +23,7 @@
 var Float64Array = require( './../../float64' );
 var Float32Array = require( './../../float32' );
 var Float16Array = require( './../../float16' );
+var Uint64Array = require( './../../uint64' );
 var Uint32Array = require( './../../uint32' );
 var Int32Array = require( './../../int32' );
 var Uint16Array = require( './../../uint16' );
@@ -42,6 +43,7 @@ var CTORS = [
 	Float64Array,
 	Float32Array,
 	Float16Array,
+	Uint64Array,
 	Int32Array,
 	Uint32Array,
 	Int16Array,
