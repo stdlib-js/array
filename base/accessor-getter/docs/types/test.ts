@@ -1,0 +1,229 @@
+/*
+* @license Apache-2.0
+*
+* Copyright (c) 2022 The Stdlib Authors.
+*
+* Licensed under the Apache License, Version 2.0 (the "License");
+* you may not use this file except in compliance with the License.
+* You may obtain a copy of the License at
+*
+*    http://www.apache.org/licenses/LICENSE-2.0
+*
+* Unless required by applicable law or agreed to in writing, software
+* distributed under the License is distributed on an "AS IS" BASIS,
+* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+* See the License for the specific language governing permissions and
+* limitations under the License.
+*/
+
+/// <reference types="@stdlib/types"/>
+
+import { AccessorArrayLike } from '@stdlib/types/array';
+import BooleanArray = require( './../../../../bool' );
+import Complex128Array = require( './../../../../complex128' );
+import Complex64Array = require( './../../../../complex64' );
+import Int64Array = require( './../../../../int64' );
+import Uint64Array = require( './../../../../uint64' );
+import getter = require( './index' );
+
+/**
+* Returns an array-like object supporting the get/set protocol.
+*
+* @returns array-like object
+*/
+function accessorArray(): AccessorArrayLike<number> {
+	const arr: AccessorArrayLike<number> = {
+		'0': 1,
+		'1': 2,
+		'2': 3,
+		'3': 4,
+		'length': 4,
+		'get': ( idx: number ): number => {
+			return arr[ idx ];
+		},
+		'set': ( value: number, idx: number ): void => {
+			arr[ idx ] = value;
+		}
+	};
+	return arr;
+}
+
+
+// TESTS //
+
+// The function returns a function...
+{
+	getter( 'complex128' ); // $ExpectType GetComplex128
+	getter( 'complex64' ); // $ExpectType GetComplex64
+	getter( 'uint64' ); // $ExpectType GetUint64
+	getter( 'int64' ); // $ExpectType GetInt64
+	getter( 'bool' ); // $ExpectType GetBoolean
+	getter( 'foo' ); // $ExpectType GetArrayLike<unknown>
+}
+
+// The compiler throws an error if the function is provided a first argument which is not a string...
+{
+	getter( 5 ); // $ExpectError
+	getter( true ); // $ExpectError
+	getter( false ); // $ExpectError
+	getter( null ); // $ExpectError
+	getter( {} ); // $ExpectError
+	getter( [] ); // $ExpectError
+	getter( ( x: number ): number => x ); // $ExpectError
+}
+
+// The compiler throws an error if the function is provided an unsupported number of arguments...
+{
+	getter(); // $ExpectError
+	getter( 'complex128', {} ); // $ExpectError
+}
+
+// The function returns a function which returns an array element...
+{
+	const get1 = getter<number>( 'foo' );
+	const x1 = accessorArray();
+	get1( x1, 2 ); // $ExpectType number
+
+	const get2 = getter( 'complex128' );
+	const x2 = new Complex128Array( [ 1, 2, 3, 4 ] );
+	get2( x2, 1 ); // $ExpectType void | Complex128
+
+	const get3 = getter( 'complex64' );
+	const x3 = new Complex64Array( [ 1, 2, 3, 4 ] );
+	get3( x3, 1 ); // $ExpectType void | Complex64
+
+	const get4 = getter( 'uint64' );
+	const x4 = new Uint64Array( [ 1, 2, 3, 4 ] );
+	get4( x4, 1 ); // $ExpectType void | Uint64
+
+	const get5 = getter( 'int64' );
+	const x5 = new Int64Array( [ 1, 2, 3, 4 ] );
+	get5( x5, 1 ); // $ExpectType void | Int64
+
+	const get6 = getter( 'bool' );
+	const x6 = new BooleanArray( [ true, false, true, false ] );
+	get6( x6, 1 ); // $ExpectType boolean | void
+}
+
+// The compiler throws an error if the returned function is provided a first argument which is not a accessor array...
+{
+	const get1 = getter( 'foo' );
+	get1( 5, 1 ); // $ExpectError
+	get1( true, 1 ); // $ExpectError
+	get1( false, 1 ); // $ExpectError
+	get1( null, 1 ); // $ExpectError
+	get1( {}, 1 ); // $ExpectError
+
+	const get2 = getter( 'complex128' );
+	get2( 5, 1 ); // $ExpectError
+	get2( true, 1 ); // $ExpectError
+	get2( false, 1 ); // $ExpectError
+	get2( null, 1 ); // $ExpectError
+	get2( {}, 1 ); // $ExpectError
+
+	const get3 = getter( 'complex64' );
+	get3( 5, 1 ); // $ExpectError
+	get3( true, 1 ); // $ExpectError
+	get3( false, 1 ); // $ExpectError
+	get3( null, 1 ); // $ExpectError
+	get3( {}, 1 ); // $ExpectError
+
+	const get4 = getter( 'uint64' );
+	get4( 5, 1 ); // $ExpectError
+	get4( true, 1 ); // $ExpectError
+	get4( false, 1 ); // $ExpectError
+	get4( null, 1 ); // $ExpectError
+	get4( {}, 1 ); // $ExpectError
+
+	const get5 = getter( 'int64' );
+	get5( 5, 1 ); // $ExpectError
+	get5( true, 1 ); // $ExpectError
+	get5( false, 1 ); // $ExpectError
+	get5( null, 1 ); // $ExpectError
+	get5( {}, 1 ); // $ExpectError
+
+	const get6 = getter( 'bool' );
+	get6( 5, 1 ); // $ExpectError
+	get6( true, 1 ); // $ExpectError
+	get6( false, 1 ); // $ExpectError
+	get6( null, 1 ); // $ExpectError
+	get6( {}, 1 ); // $ExpectError
+}
+
+// The compiler throws an error if the returned function is provided a second argument which is not a number...
+{
+	const get1 = getter( 'foo' );
+	get1( accessorArray(), '5' ); // $ExpectError
+	get1( accessorArray(), true ); // $ExpectError
+	get1( accessorArray(), false ); // $ExpectError
+	get1( accessorArray(), null ); // $ExpectError
+	get1( accessorArray(), {} ); // $ExpectError
+
+	const get2 = getter( 'complex128' );
+	get2( new Complex128Array( [ 1, 2, 3, 4 ] ), '5' ); // $ExpectError
+	get2( new Complex128Array( [ 1, 2, 3, 4 ] ), true ); // $ExpectError
+	get2( new Complex128Array( [ 1, 2, 3, 4 ] ), false ); // $ExpectError
+	get2( new Complex128Array( [ 1, 2, 3, 4 ] ), null ); // $ExpectError
+	get2( new Complex128Array( [ 1, 2, 3, 4 ] ), {} ); // $ExpectError
+
+	const get3 = getter( 'complex64' );
+	get3( new Complex64Array( [ 1, 2, 3, 4 ] ), '5' ); // $ExpectError
+	get3( new Complex64Array( [ 1, 2, 3, 4 ] ), true ); // $ExpectError
+	get3( new Complex64Array( [ 1, 2, 3, 4 ] ), false ); // $ExpectError
+	get3( new Complex64Array( [ 1, 2, 3, 4 ] ), null ); // $ExpectError
+	get3( new Complex64Array( [ 1, 2, 3, 4 ] ), {} ); // $ExpectError
+
+	const get4 = getter( 'uint64' );
+	get4( new Uint64Array( [ 1, 2, 3, 4 ] ), '5' ); // $ExpectError
+	get4( new Uint64Array( [ 1, 2, 3, 4 ] ), true ); // $ExpectError
+	get4( new Uint64Array( [ 1, 2, 3, 4 ] ), false ); // $ExpectError
+	get4( new Uint64Array( [ 1, 2, 3, 4 ] ), null ); // $ExpectError
+	get4( new Uint64Array( [ 1, 2, 3, 4 ] ), {} ); // $ExpectError
+
+	const get5 = getter( 'int64' );
+	get5( new Int64Array( [ 1, 2, 3, 4 ] ), '5' ); // $ExpectError
+	get5( new Int64Array( [ 1, 2, 3, 4 ] ), true ); // $ExpectError
+	get5( new Int64Array( [ 1, 2, 3, 4 ] ), false ); // $ExpectError
+	get5( new Int64Array( [ 1, 2, 3, 4 ] ), null ); // $ExpectError
+	get5( new Int64Array( [ 1, 2, 3, 4 ] ), {} ); // $ExpectError
+
+	const get6 = getter( 'bool' );
+	get6( new BooleanArray( [ true, false, true, false ] ), '5' ); // $ExpectError
+	get6( new BooleanArray( [ true, false, true, false ] ), true ); // $ExpectError
+	get6( new BooleanArray( [ true, false, true, false ] ), false ); // $ExpectError
+	get6( new BooleanArray( [ true, false, true, false ] ), null ); // $ExpectError
+	get6( new BooleanArray( [ true, false, true, false ] ), {} ); // $ExpectError
+}
+
+// The compiler throws an error if the returned function is provided an unsupported number of arguments...
+{
+	const get1 = getter( 'foo' );
+	get1(); // $ExpectError
+	get1( [] ); // $ExpectError
+	get1( [], 1, 2 ); // $ExpectError
+
+	const get2 = getter( 'complex128' );
+	get2(); // $ExpectError
+	get2( new Complex128Array( [] ) ); // $ExpectError
+	get2( new Complex128Array( [] ), 1, 2 ); // $ExpectError
+
+	const get3 = getter( 'complex64' );
+	get3(); // $ExpectError
+	get3( new Complex64Array( [] ) ); // $ExpectError
+	get3( new Complex64Array( [] ), 1, 2 ); // $ExpectError
+
+	const get4 = getter( 'uint64' );
+	get4(); // $ExpectError
+	get4( new Uint64Array( [] ) ); // $ExpectError
+	get4( new Uint64Array( [] ), 1, 2 ); // $ExpectError
+
+	const get5 = getter( 'int64' );
+	get5(); // $ExpectError
+	get5( new Int64Array( [] ) ); // $ExpectError
+	get5( new Int64Array( [] ), 1, 2 ); // $ExpectError
+
+	const get6 = getter( 'bool' );
+	get6(); // $ExpectError
+	get6( new BooleanArray( [] ) ); // $ExpectError
+	get6( new BooleanArray( [] ), 1, 2 ); // $ExpectError
+}
