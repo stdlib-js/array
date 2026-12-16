@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-12)
+## Unreleased (2026-12-16)
 
 <section class="features">
 
 ### Features
 
+-   [`b6d8c79`](https://github.com/stdlib-js/stdlib/commit/b6d8c795db409a927ca58f6f146d4b80807dc959) - add `uint64`, `int64`, and `bool` support to `array/base/accessor-setter` [(#17551)](https://github.com/stdlib-js/stdlib/pull/17551)
 -   [`7b91828`](https://github.com/stdlib-js/stdlib/commit/7b9182870de3a3c797f24cf71fd148b658a800f9) - register `Uint64Array` in `array/ctors` [(#17057)](https://github.com/stdlib-js/stdlib/pull/17057)
 -   [`24c5060`](https://github.com/stdlib-js/stdlib/commit/24c5060cdc21b9b3913d0dce38403aa8cd625dbc) - add `map` method to `array/int64` [(#16718)](https://github.com/stdlib-js/stdlib/pull/16718)
 -   [`9094fd0`](https://github.com/stdlib-js/stdlib/commit/9094fd03e131c74e43b2190735a216b7a814214c) - add `map` method to `array/uint64` [(#15901)](https://github.com/stdlib-js/stdlib/pull/15901)
@@ -136,6 +137,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`b6d8c79`](https://github.com/stdlib-js/stdlib/commit/b6d8c795db409a927ca58f6f146d4b80807dc959) - **feat:** add `uint64`, `int64`, and `bool` support to `array/base/accessor-setter` [(#17551)](https://github.com/stdlib-js/stdlib/pull/17551) _(by Abdul Kaium)_
 -   [`8375ca3`](https://github.com/stdlib-js/stdlib/commit/8375ca32a753bdf74e7824678075ef30ea84b057) - **chore:** clean-up [(#17414)](https://github.com/stdlib-js/stdlib/pull/17414) _(by Philipp Burckhardt)_
 -   [`7d9be3e`](https://github.com/stdlib-js/stdlib/commit/7d9be3ed19ffff4f177ea2485a19ceaf7384a687) - **docs:** update examples [(#17387)](https://github.com/stdlib-js/stdlib/pull/17387) _(by stdlib-bot)_
 -   [`c98f571`](https://github.com/stdlib-js/stdlib/commit/c98f5716cda474c2f6d55033abfc74548d87d19a) - **docs:** clean-up [(#17388)](https://github.com/stdlib-js/stdlib/pull/17388) _(by stdlib-bot)_
