@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-16)
+## Unreleased (2026-12-20)
 
 <section class="features">
 
@@ -108,6 +108,7 @@
 
 ### Bug Fixes
 
+-   [`f82441e`](https://github.com/stdlib-js/stdlib/commit/f82441e58d099f5e3e8341731bd1dfe39f3472fa) - correctly handle boolean arrays [(#17662)](https://github.com/stdlib-js/stdlib/pull/17662)
 -   [`e3d79ed`](https://github.com/stdlib-js/stdlib/commit/e3d79ed5835cbeb72291ea87de791dbe9af42802) - correct TypeScript types in top-level `array` declarations [(#12365)](https://github.com/stdlib-js/stdlib/pull/12365)
 -   [`12adab4`](https://github.com/stdlib-js/stdlib/commit/12adab48dafb29d089b9b75566cf0e263c38ef9e) - correct return and parameter types in `array/base` declarations [(#12364)](https://github.com/stdlib-js/stdlib/pull/12364)
 -   [`83d96bf`](https://github.com/stdlib-js/stdlib/commit/83d96bf000bb617869dcd17ed808be4a64dae10d) - return a single element in `array/base/logspace` when `length` is `1` [(#16937)](https://github.com/stdlib-js/stdlib/pull/16937)
@@ -125,9 +126,9 @@
 
 ### Closed Issues
 
-A total of 3 issues were closed in this release:
+A total of 4 issues were closed in this release:
 
-[#12890](https://github.com/stdlib-js/stdlib/issues/12890), [#15176](https://github.com/stdlib-js/stdlib/issues/15176), [#16910](https://github.com/stdlib-js/stdlib/issues/16910)
+[#12890](https://github.com/stdlib-js/stdlib/issues/12890), [#15176](https://github.com/stdlib-js/stdlib/issues/15176), [#16910](https://github.com/stdlib-js/stdlib/issues/16910), [#17661](https://github.com/stdlib-js/stdlib/issues/17661)
 
 </section>
 
@@ -139,6 +140,7 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`f82441e`](https://github.com/stdlib-js/stdlib/commit/f82441e58d099f5e3e8341731bd1dfe39f3472fa) - **fix:** correctly handle boolean arrays [(#17662)](https://github.com/stdlib-js/stdlib/pull/17662) _(by Madhav Sai)_
 -   [`4013aab`](https://github.com/stdlib-js/stdlib/commit/4013aab35c1534631ea1c58876671a7a9669e0a2) - **feat:** add `uint64` support to `array/dtype` [(#17548)](https://github.com/stdlib-js/stdlib/pull/17548) _(by Abdul Kaium, Athan Reines)_
 -   [`c523f46`](https://github.com/stdlib-js/stdlib/commit/c523f467548f77077e41d9f56e2a763f4dbb5740) - **feat:** add `uint64`, `int64`, and `bool` support to `array/base/accessor-getter` [(#17550)](https://github.com/stdlib-js/stdlib/pull/17550) _(by Abdul Kaium)_
 -   [`b6d8c79`](https://github.com/stdlib-js/stdlib/commit/b6d8c795db409a927ca58f6f146d4b80807dc959) - **feat:** add `uint64`, `int64`, and `bool` support to `array/base/accessor-setter` [(#17551)](https://github.com/stdlib-js/stdlib/pull/17551) _(by Abdul Kaium)_
@@ -324,7 +326,7 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 13 people contributed to this release. Thank you to the following contributors:
+A total of 14 people contributed to this release. Thank you to the following contributors:
 
 -   Abdul Kaium
 -   Aditya Pratap Singh
@@ -332,6 +334,7 @@ A total of 13 people contributed to this release. Thank you to the following con
 -   Divit Jain
 -   Gururaj Gurram
 -   Kartik
+-   Madhav Sai
 -   Mustansir-06
 -   Nakul Krishnakumar
 -   Philipp Burckhardt
