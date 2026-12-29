@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-20)
+## Unreleased (2026-12-29)
 
 <section class="features">
 
@@ -140,6 +140,7 @@ A total of 4 issues were closed in this release:
 
 <details>
 
+-   [`99bc6bd`](https://github.com/stdlib-js/stdlib/commit/99bc6bd767f1846de3bca0d5d8577bed6d38a044) - **docs:** fix comment typo [(#17982)](https://github.com/stdlib-js/stdlib/pull/17982) _(by Philipp Burckhardt)_
 -   [`f82441e`](https://github.com/stdlib-js/stdlib/commit/f82441e58d099f5e3e8341731bd1dfe39f3472fa) - **fix:** correctly handle boolean arrays [(#17662)](https://github.com/stdlib-js/stdlib/pull/17662) _(by Madhav Sai)_
 -   [`4013aab`](https://github.com/stdlib-js/stdlib/commit/4013aab35c1534631ea1c58876671a7a9669e0a2) - **feat:** add `uint64` support to `array/dtype` [(#17548)](https://github.com/stdlib-js/stdlib/pull/17548) _(by Abdul Kaium, Athan Reines)_
 -   [`c523f46`](https://github.com/stdlib-js/stdlib/commit/c523f467548f77077e41d9f56e2a763f4dbb5740) - **feat:** add `uint64`, `int64`, and `bool` support to `array/base/accessor-getter` [(#17550)](https://github.com/stdlib-js/stdlib/pull/17550) _(by Abdul Kaium)_
