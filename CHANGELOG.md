@@ -108,6 +108,7 @@
 
 ### Bug Fixes
 
+-   [`7c49f2c`](https://github.com/stdlib-js/stdlib/commit/7c49f2c843fa240adcc0a74bd641798d12d635ea) - return current elements for allowed duplicates [(#17929)](https://github.com/stdlib-js/stdlib/pull/17929)
 -   [`f82441e`](https://github.com/stdlib-js/stdlib/commit/f82441e58d099f5e3e8341731bd1dfe39f3472fa) - correctly handle boolean arrays [(#17662)](https://github.com/stdlib-js/stdlib/pull/17662)
 -   [`e3d79ed`](https://github.com/stdlib-js/stdlib/commit/e3d79ed5835cbeb72291ea87de791dbe9af42802) - correct TypeScript types in top-level `array` declarations [(#12365)](https://github.com/stdlib-js/stdlib/pull/12365)
 -   [`12adab4`](https://github.com/stdlib-js/stdlib/commit/12adab48dafb29d089b9b75566cf0e263c38ef9e) - correct return and parameter types in `array/base` declarations [(#12364)](https://github.com/stdlib-js/stdlib/pull/12364)
@@ -140,6 +141,7 @@ A total of 4 issues were closed in this release:
 
 <details>
 
+-   [`7c49f2c`](https://github.com/stdlib-js/stdlib/commit/7c49f2c843fa240adcc0a74bd641798d12d635ea) - **fix:** return current elements for allowed duplicates [(#17929)](https://github.com/stdlib-js/stdlib/pull/17929) _(by Ujjwal Verma)_
 -   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
 -   [`99bc6bd`](https://github.com/stdlib-js/stdlib/commit/99bc6bd767f1846de3bca0d5d8577bed6d38a044) - **docs:** fix comment typo [(#17982)](https://github.com/stdlib-js/stdlib/pull/17982) _(by Philipp Burckhardt)_
 -   [`f82441e`](https://github.com/stdlib-js/stdlib/commit/f82441e58d099f5e3e8341731bd1dfe39f3472fa) - **fix:** correctly handle boolean arrays [(#17662)](https://github.com/stdlib-js/stdlib/pull/17662) _(by Madhav Sai)_
@@ -328,7 +330,7 @@ A total of 4 issues were closed in this release:
 
 ### Contributors
 
-A total of 15 people contributed to this release. Thank you to the following contributors:
+A total of 16 people contributed to this release. Thank you to the following contributors:
 
 -   Abdul Kaium
 -   Abhay Siri A M
@@ -343,6 +345,7 @@ A total of 15 people contributed to this release. Thank you to the following con
 -   Philipp Burckhardt
 -   SARTHAK
 -   Samarth Kolarkar
+-   Ujjwal Verma
 -   anee3
 -   titanniya542-spec
 
