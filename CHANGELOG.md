@@ -140,6 +140,7 @@ A total of 4 issues were closed in this release:
 
 <details>
 
+-   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
 -   [`99bc6bd`](https://github.com/stdlib-js/stdlib/commit/99bc6bd767f1846de3bca0d5d8577bed6d38a044) - **docs:** fix comment typo [(#17982)](https://github.com/stdlib-js/stdlib/pull/17982) _(by Philipp Burckhardt)_
 -   [`f82441e`](https://github.com/stdlib-js/stdlib/commit/f82441e58d099f5e3e8341731bd1dfe39f3472fa) - **fix:** correctly handle boolean arrays [(#17662)](https://github.com/stdlib-js/stdlib/pull/17662) _(by Madhav Sai)_
 -   [`4013aab`](https://github.com/stdlib-js/stdlib/commit/4013aab35c1534631ea1c58876671a7a9669e0a2) - **feat:** add `uint64` support to `array/dtype` [(#17548)](https://github.com/stdlib-js/stdlib/pull/17548) _(by Abdul Kaium, Athan Reines)_
@@ -327,9 +328,10 @@ A total of 4 issues were closed in this release:
 
 ### Contributors
 
-A total of 14 people contributed to this release. Thank you to the following contributors:
+A total of 15 people contributed to this release. Thank you to the following contributors:
 
 -   Abdul Kaium
+-   Abhay Siri A M
 -   Aditya Pratap Singh
 -   Athan Reines
 -   Divit Jain
