@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-31)
+## Unreleased (2027-01-02)
 
 <section class="features">
 
@@ -142,6 +142,7 @@ A total of 4 issues were closed in this release:
 
 <details>
 
+-   [`529bef9`](https://github.com/stdlib-js/stdlib/commit/529bef913e05d1a2813ee75614c46e18378934e8) - **chore:** clean-up [(#18104)](https://github.com/stdlib-js/stdlib/pull/18104) _(by Philipp Burckhardt)_
 -   [`2904c66`](https://github.com/stdlib-js/stdlib/commit/2904c6600473492b685d45e4eeab7e13ea2febd9) - **fix:** interpolate original argument in error message [(#18075)](https://github.com/stdlib-js/stdlib/pull/18075) _(by Ankush Garg, Athan Reines)_
 -   [`7c49f2c`](https://github.com/stdlib-js/stdlib/commit/7c49f2c843fa240adcc0a74bd641798d12d635ea) - **fix:** return current elements for allowed duplicates [(#17929)](https://github.com/stdlib-js/stdlib/pull/17929) _(by Ujjwal Verma)_
 -   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
